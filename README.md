@@ -421,6 +421,4 @@ Specification (SRS v4.1); the test data is listed in `docs/test_data_inventory.m
 
 The program uses two locally hosted models at run time: NuExtract 3 (NuMind) and Phi-4 (Microsoft), through
 Ollama. During development the team used Claude (Anthropic), Claude Sonnet 5.5 and Claude Opus 5.5, to help
-write and review code, tests and documentation, including this README. The team is responsible for reviewing
-and testing that work; the SRS and the Detailed Design Document record where AI was used and what has been
-reviewed.
+write and review code, tests and documentation, including this README.
