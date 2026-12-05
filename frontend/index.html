@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HCSO Grant Portal</title>
+    <!-- Sets the colour mode saved in this browser (see src/theme.js) before anything is drawn,
+         so dark mode does not flash light while the page script loads -->
+    <script>
+      try {
+        if (localStorage.getItem('hcso_theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+      } catch (e) { /* storage unavailable: light mode */ }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

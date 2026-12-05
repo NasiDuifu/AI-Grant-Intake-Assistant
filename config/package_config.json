@@ -1,0 +1,113 @@
+{
+  "appendix_title": "Submitted Information",
+
+  "group_headings": {
+    "intake": "Request Information",
+    "goals": "Goals and Objectives",
+    "budget": "Budget",
+    "partners": "Partners"
+  },
+
+  "item_titles": {
+    "goals": "Goal",
+    "budget": "Budget item",
+    "partners": "Partner"
+  },
+
+  "field_labels": {
+    "requesting_division": "Requesting division",
+    "project_name": "Project name",
+    "project_point_of_contact": "Point of contact",
+    "request_type": "Type of request",
+    "current_state": "Current state",
+    "proposed_solution": "Proposed solution",
+    "project_description": "Project description",
+    "operational_problem": "Operational problem or need",
+    "population_impacted": "Who is impacted",
+    "public_safety_impact": "Public safety impact",
+    "supporting_data": "Supporting statistics and data",
+    "total_funding_requested": "Total funding requested",
+    "recurring_costs_description": "Recurring costs",
+    "implementation_timeline": "Implementation timeline",
+    "sustainability_plan": "Sustainability plan",
+    "procurement_dependencies": "Procurement and implementation dependencies",
+    "existing_funding_context": "Existing funding and related initiatives",
+    "level": "Type",
+    "is_measurable": "Measurable",
+    "target_metric": "Target",
+    "item_description": "Item",
+    "unit_cost": "Cost per unit",
+    "calculation_method": "How the cost was calculated",
+    "is_nonexpendable_equipment": "Non-expendable equipment",
+    "useful_life_years": "Useful life (years)"
+  },
+
+  "sections": [
+    {
+      "title": "Executive Project Summary",
+      "guidance": "An overview of the project: who is requesting funding, what the project is, and the total cost.",
+      "sources": ["project_name", "requesting_division", "request_type", "proposed_solution", "project_description", "total_funding_requested"]
+    },
+    {
+      "title": "Statement of Need / Problem",
+      "guidance": "The problem or need this project addresses.",
+      "sources": ["operational_problem", "current_state"]
+    },
+    {
+      "title": "Proposed Project Description",
+      "guidance": "What will be purchased, built, or implemented.",
+      "sources": ["proposed_solution", "project_description", "procurement_dependencies"]
+    },
+    {
+      "title": "Goals and Measurable Objectives",
+      "guidance": "The goals and their objectives.",
+      "sources": ["goals"]
+    },
+    {
+      "title": "Target Population / Beneficiaries",
+      "guidance": "Who will benefit from the project.",
+      "sources": ["population_impacted"]
+    },
+    {
+      "title": "Public Safety / Community Impact",
+      "guidance": "The public safety impact of the project.",
+      "sources": ["public_safety_impact"]
+    },
+    {
+      "title": "Preliminary Budget and Budget Details",
+      "guidance": "The budget items, their amounts, and the total funding requested.",
+      "sources": ["budget", "total_funding_requested", "existing_funding_context"]
+    },
+    {
+      "title": "Implementation Timeline",
+      "guidance": "The implementation timeline.",
+      "sources": ["implementation_timeline"]
+    },
+    {
+      "title": "Expected Outcomes / Performance Measures",
+      "guidance": "The expected results and how they will be measured.",
+      "sources": ["goals", "public_safety_impact"]
+    },
+    {
+      "title": "Sustainability / Recurring Cost Information",
+      "guidance": "The ongoing costs after the initial funding and the plan to sustain the project.",
+      "sources": ["sustainability_plan", "recurring_costs_description"]
+    },
+    {
+      "title": "Agency and Partner Roles",
+      "guidance": "The requesting agency and each partner, and what each is responsible for.",
+      "sources": ["partners", "requesting_division"]
+    },
+    {
+      "title": "Available Supporting Data / Documentation",
+      "guidance": "The supporting data or documents that are available.",
+      "sources": ["supporting_data"]
+    },
+    {
+      "title": "Missing Information or Areas Requiring Follow-Up",
+      "guidance": "The information that was not provided.",
+      "sources": [],
+      "kind": "missing_information"
+    }
+  ]
+}

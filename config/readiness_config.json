@@ -1,0 +1,185 @@
+{
+  "intake": {
+    "requesting_division":        { "required": true,  "weight": 0.02, "ask": "Which division or unit is asking for this grant?" },
+    "project_point_of_contact":   { "required": true,  "weight": 0.02, "ask": "Who is in charge of this request? A name or job title is fine." },
+    "project_name":               { "required": true,  "weight": 0.03, "ask": "What is the name of this project?" },
+    "request_type":               { "required": true,  "weight": 0.01, "ask": "Is this for gear, tech, training, a program, staff, or something else?" },
+
+    "operational_problem": {
+      "required": true, "weight": 0.15,
+      "ask": "What problem are you trying to fix?",
+      "criteria": [
+        { "id": "specific", "must": true,  "text": "Names a specific operational problem, not only a general need such as better equipment",
+          "ask": "What exactly is the problem in your work?" },
+        { "id": "effect",   "must": true,  "text": "Says what goes wrong because of the problem, such as delays, safety risks, or costs",
+          "ask": "What goes wrong because of this problem?" },
+        { "id": "evidence", "must": false, "text": "Gives a number, a frequency, or a concrete example of the problem",
+          "ask": "How often does this happen, or can you give an example?" }
+      ]
+    },
+    "current_state": {
+      "required": true, "weight": 0.08,
+      "ask": "How is this work done today?",
+      "criteria": [
+        { "id": "today",  "must": true,  "text": "Describes how the work is done today, such as the current equipment, staff, or process",
+          "ask": "How is this work done today, and with what?" },
+        { "id": "limits", "must": false, "text": "Says what limits or is wrong with the way the work is done today",
+          "ask": "What is hard or not working about how it is done now?" }
+      ]
+    },
+    "proposed_solution": {
+      "required": true, "weight": 0.08,
+      "ask": "What do you want to buy or do, and how will it change the work?",
+      "criteria": [
+        { "id": "what",   "must": true, "text": "Names what will be bought, hired, built, or done",
+          "ask": "What will you buy, hire, build, or do?" },
+        { "id": "change", "must": true, "text": "Says how this will change the way the work is done",
+          "ask": "How will this change the way the work gets done?" }
+      ]
+    },
+    "project_description": {
+      "required": false, "weight": 0.05,
+      "ask": "What will the project do, and who will do it?",
+      "criteria": [
+        { "id": "summary", "must": true, "text": "Summarizes what the project will do and who will carry it out",
+          "ask": "What will the project do, and who will do it?" }
+      ]
+    },
+    "population_impacted": {
+      "required": false, "weight": 0.03,
+      "ask": "Who will this project help?",
+      "criteria": [
+        { "id": "who",  "must": true,  "text": "Names who is affected, such as the residents of an area, deputies, or a group of people",
+          "ask": "Who will this project help?" },
+        { "id": "size", "must": false, "text": "Gives the size of the group or the area affected",
+          "ask": "About how many people, or how big an area, will it help?" }
+      ]
+    },
+    "public_safety_impact": {
+      "required": true, "weight": 0.1,
+      "ask": "How will this project make people safer?",
+      "criteria": [
+        { "id": "benefit", "must": true,  "text": "Names a specific public safety benefit, such as faster response times or fewer injuries",
+          "ask": "What will be safer or better because of this project?" },
+        { "id": "measure", "must": false, "text": "Says how the benefit will be measured, or gives an expected amount of improvement",
+          "ask": "How will you know it worked, or how much better do you hope it gets?" }
+      ]
+    },
+    "supporting_data": {
+      "required": false, "weight": 0.06,
+      "ask": "Do you have any numbers or records that show the need?",
+      "criteria": [
+        { "id": "figure", "must": true,  "text": "Gives at least one number, statistic, or dated record",
+          "ask": "Can you share a number or a dated record that shows the need?" },
+        { "id": "source", "must": false, "text": "Names where the data comes from",
+          "ask": "Where do those numbers come from?" }
+      ]
+    },
+    "implementation_timeline": {
+      "required": false, "weight": 0.04,
+      "ask": "When will the main steps of the project happen?",
+      "criteria": [
+        { "id": "dates", "must": true, "text": "Gives dates, months, or durations for the main steps of the project",
+          "ask": "When will the main steps happen? Months or dates are fine." }
+      ]
+    },
+    "sustainability_plan": {
+      "required": false, "weight": 0.06,
+      "ask": "How will you keep this going after the grant ends?",
+      "criteria": [
+        { "id": "after_grant", "must": true, "text": "Says how the project will be paid for or kept running after the grant ends",
+          "ask": "How will this be paid for after the grant ends?" }
+      ]
+    },
+    "recurring_costs_description": {
+      "required": false, "weight": 0.04,
+      "ask": "What costs will keep coming after you buy it, if any?",
+      "criteria": [
+        { "id": "which",  "must": true,  "text": "Names the costs that continue after the purchase, such as maintenance, licenses, or training, or says there are none",
+          "ask": "What costs will keep coming after you buy it, or are there none?" },
+        { "id": "amount", "must": false, "text": "Gives an amount or an estimate for those continuing costs",
+          "ask": "About how much will those costs be each year?" }
+      ]
+    },
+    "procurement_dependencies": {
+      "required": false, "weight": 0.02,
+      "ask": "How will you buy it, and must anything happen first?",
+      "criteria": [
+        { "id": "steps", "must": true, "text": "Says how the items will be purchased or what must happen first, or says there are no dependencies",
+          "ask": "How will you buy it, and must anything happen first? Or is there nothing?" }
+      ]
+    },
+    "existing_funding_context": {
+      "required": false, "weight": 0.02,
+      "ask": "Does any money pay for this need now, or did it in the past?",
+      "criteria": [
+        { "id": "funding", "must": true, "text": "Names current or past funding for this need, or says there is none",
+          "ask": "Does any money pay for this now, or did it before? Or is there none?" }
+      ]
+    },
+
+    "total_funding_requested":    { "required": true,  "weight": 0.05, "ask": "How much money in total are you asking for?" }
+  },
+
+  "goals": {
+    "min_required": 1,
+    "weight_per_goal": 0.05,
+    "max_scored": 1,
+    "item_requires": ["description", ["target_metric", "target_date"]],
+    "ask_new": "What do you want this project to achieve, and by when?",
+    "ask_fields": {
+      "description": "What do you want to achieve?",
+      "target_metric": "What number or result do you want to reach?",
+      "target_date": "By when?"
+    }
+  },
+
+  "budget": {
+    "min_required_items": 1,
+    "weight_per_item": 0.05,
+    "max_scored": 1,
+    "item_requires": ["item_description", "quantity", "unit_cost", "justification"],
+    "ask_new": "What will you buy or pay for with this grant, and what does it cost?",
+    "ask_fields": {
+      "item_description": "What is it?",
+      "quantity": "How many do you need?",
+      "unit_cost": "How much does one cost?",
+      "justification": "Why do you need it?"
+    }
+  },
+
+  "partners": {
+    "min_required": 0,
+    "weight_per_partner": 0.04,
+    "max_scored": 1,
+    "item_requires": ["name", "role"],
+    "ask_new": "Will any other group work with you on this, and what will they do?",
+    "ask_fields": {
+      "name": "What is the group's name?",
+      "role": "What will they do in the project?"
+    }
+  },
+
+  "questions": {
+    "max_per_turn": 3
+  },
+
+  "scoring": {
+    "max_score": 1,
+
+    "ranges": {
+      "ready": {
+        "min": 80,
+        "label": "Ready for Grant Writer"
+      },
+      "needs_work": {
+        "min": 50,
+        "label": "Needs Additional Information"
+      },
+      "not_ready": {
+        "min": 0,
+        "label": "Not Ready"
+      }
+    }
+  }
+}
